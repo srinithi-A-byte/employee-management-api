@@ -1,1 +1,4 @@
 Generic single-database configuration.
+## Git Workflow
+
+Feature branch → Pull Request → Code Review → Merge to main
